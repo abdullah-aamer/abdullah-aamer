@@ -2,7 +2,7 @@
 
 ## 💫 About Me
 
-I’m in my third semester of a BS in Computer Science at **NUTECH Islamabad**. I’m exploring **AI** and **cybersecurity**, and I enjoy writing about what I learn.
+I’m in my third semester of a BS in Computer Science at **NUTECH Islamabad**. I’m exploring **AI** and **cybersecurity**. I also enjoy writing and discovering new areas of computing.
 
 **Projects** &nbsp; [CareQ](https://github.com/abdullah-aamer/CareQ) · [Gym Management System](https://github.com/abdullah-aamer/Gym-Management-System) · [Timed Quiz](https://github.com/abdullah-aamer/Simple-Quiz-Appication)
 
@@ -21,8 +21,8 @@ I’m in my third semester of a BS in Computer Science at **NUTECH Islamabad**. 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="55%" src="https://github-readme-stats.shion.dev/api?username=abdullah-aamer&amp;theme=github_dark_dimmed&amp;hide_border=false&amp;include_all_commits=true&amp;count_private=true" alt="Abdullah’s public GitHub statistics">
-  <img width="41.5%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=abdullah-aamer&amp;theme=github_dark_dimmed&amp;hide_border=false&amp;include_all_commits=true&amp;count_private=true&amp;layout=compact" alt="Most used languages in public repositories">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abdullah-aamer&amp;theme=github_dark&amp;animation=rise" alt="Public GitHub statistics for Abdullah Aamer">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdullah-aamer&amp;theme=github_dark&amp;animation=rise" alt="Top languages by repository">
 </p>
 <p align="center">
   <img width="495" src="https://streak-stats.demolab.com/?user=abdullah-aamer&amp;theme=github_dark_dimmed&amp;hide_border=false" alt="GitHub contribution streak">
