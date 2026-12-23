@@ -34,8 +34,4 @@ I’m in my third semester of a BS in Computer Science at **NUTECH Islamabad**. 
   <img width="650" src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=radical" alt="Rotating programming quote">
 </p>
 
-### ☕ Support My Work
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/abdullah._.aamer)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
